@@ -318,7 +318,7 @@ impl Decoder for ServerCodec {
             .map(|pdu| Some(RequestAdu { hdr, pdu }))
             .map_err(|err| {
                 // Unrecoverable error
-                log::error!("Failed to decode request PDU: {}", err);
+                log::error!("Failed to decode request PDU: {err}");
                 err
             })
     }

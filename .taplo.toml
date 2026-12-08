@@ -3,3 +3,11 @@
 
 [formatting]
 column_width = 100
+
+# taplo 0.9.3 cannot parse the current SchemaStore catalog, so the schema the
+# catalog used to supply is named here and the hook no longer loads catalogs.
+[[rule]]
+include = ["**/Cargo.toml"]
+
+[rule.schema]
+url = "https://json.schemastore.org/cargo.json"
