@@ -20,7 +20,9 @@ env:
 
 jobs:
   run:
-    runs-on: Pilot_Linux
+    # This repository is a public fork: the organization's Pilot_Linux runner
+    # never takes its jobs, so they sat queued until GitHub cancelled them.
+    runs-on: ubuntu-latest
 
     steps:
       - name: Setup Python

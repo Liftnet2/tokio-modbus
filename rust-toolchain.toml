@@ -2,6 +2,6 @@
 # SPDX-License-Identifier: CC0-1.0
 
 [toolchain]
-channel = "stable"
+channel = "nightly-2026-12-07"
 profile = "minimal"
 components = ["rustfmt", "clippy"]

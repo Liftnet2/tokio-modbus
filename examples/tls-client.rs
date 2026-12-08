@@ -47,7 +47,7 @@ fn load_keys(path: &Path, password: Option<&str>) -> io::Result<PrivateKeyDer<'s
             Some(key) => match password {
                 Some(password) => {
                     let encrypted =
-                        pkcs8::EncryptedPrivateKeyInfo::from_der(&key).map_err(|err| {
+                        pkcs8::EncryptedPrivateKeyInfoRef::from_der(&key).map_err(|err| {
                             io::Error::new(io::ErrorKind::InvalidData, err.to_string())
                         })?;
                     let decrypted = encrypted.decrypt(password).map_err(|err| {

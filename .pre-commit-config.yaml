@@ -60,6 +60,8 @@ repos:
     hooks:
       - id: taplo-format
       - id: taplo-lint
+        # Without --default-schema-catalogs; see .taplo.toml.
+        args: []
   # https://reuse.software
   - repo: https://github.com/fsfe/reuse-tool
     rev: v5.0.2
